@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const EXCUSE =
-  'I set my alarm to an HR voicemail: "Got a quick second?" Half-asleep, I thought I was fired and slept till 11.';
+  'My roommate promised to wake me at 7. I woke up at 10 to him measuring my bedroom and sighing, "Oh, you\'re alive."';
 
 const outputDir = process.env.OUTPUT_DIR ?? "/output";
 mkdirSync(outputDir, { recursive: true });
